@@ -1,0 +1,8 @@
+name: flir310
+channels:
+  - defaults
+dependencies:
+  - python=3.10
+  - matplotlib
+  - ipykernel
+prefix: C:\Users\sh202\anaconda3\envs\flir310
