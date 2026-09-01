@@ -1,8 +1,7 @@
-name: flir310
+name: exposure_opt_clean
 channels:
   - defaults
 dependencies:
+  - pip
   - python=3.10
-  - matplotlib
-  - ipykernel
-prefix: C:\Users\sh202\anaconda3\envs\flir310
+prefix: C:\Users\sh202\anaconda3\envs\exposure_opt_clean
