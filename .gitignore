@@ -9,6 +9,8 @@ __pycache__/
 .venv/
 venv/
 env/
+images_a_b/
+exposure_optimization_result/
 
 # Secrets
 .env
